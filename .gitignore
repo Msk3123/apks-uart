@@ -1,0 +1,7 @@
+# Результати ISE
+/ise/sim/
+/ise/synth*/
+/ise/gccfix/
+__pycache__/
+*.vcd
+*.wdb
