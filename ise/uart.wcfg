@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+ <wave_state>
+ </wave_state>
+ <db_ref_list>
+  <db_ref path="./isim.wdb" id="1" type="auto">
+   <top_modules>
+    <top_module name="glbl" />
+    <top_module name="tb_uart" />
+   </top_modules>
+  </db_ref>
+ </db_ref_list>
+ <WVObjectSize size="17" />
+ <wvobject fp_name="/tb_uart/rst" type="logic" db_ref_id="1">
+  <obj_property name="ElementShortName">rst</obj_property>
+  <obj_property name="ObjectShortName">rst</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/tx_start" type="logic" db_ref_id="1">
+  <obj_property name="ElementShortName">tx_start</obj_property>
+  <obj_property name="ObjectShortName">tx_start</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/tx_data" type="array" db_ref_id="1">
+  <obj_property name="ElementShortName">tx_data[7:0]</obj_property>
+  <obj_property name="ObjectShortName">tx_data[7:0]</obj_property>
+  <obj_property name="Radix">HEXRADIX</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/txd" type="logic" db_ref_id="1">
+  <obj_property name="ElementShortName">txd</obj_property>
+  <obj_property name="ObjectShortName">txd</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/tx_busy" type="logic" db_ref_id="1">
+  <obj_property name="ElementShortName">tx_busy</obj_property>
+  <obj_property name="ObjectShortName">tx_busy</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/tx_done" type="logic" db_ref_id="1">
+  <obj_property name="ElementShortName">tx_done</obj_property>
+  <obj_property name="ObjectShortName">tx_done</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/dut/u_tx/state" type="array" db_ref_id="1">
+  <obj_property name="ElementShortName">u_tx/state[1:0]</obj_property>
+  <obj_property name="ObjectShortName">u_tx/state[1:0]</obj_property>
+  <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/dut/u_tx/bitn" type="array" db_ref_id="1">
+  <obj_property name="ElementShortName">u_tx/bitn[2:0]</obj_property>
+  <obj_property name="ObjectShortName">u_tx/bitn[2:0]</obj_property>
+  <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/dut/u_tx/shift" type="array" db_ref_id="1">
+  <obj_property name="ElementShortName">u_tx/shift[7:0]</obj_property>
+  <obj_property name="ObjectShortName">u_tx/shift[7:0]</obj_property>
+  <obj_property name="Radix">HEXRADIX</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/rxd" type="logic" db_ref_id="1">
+  <obj_property name="ElementShortName">rxd</obj_property>
+  <obj_property name="ObjectShortName">rxd</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/dut/u_rx/state" type="array" db_ref_id="1">
+  <obj_property name="ElementShortName">u_rx/state[1:0]</obj_property>
+  <obj_property name="ObjectShortName">u_rx/state[1:0]</obj_property>
+  <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/dut/u_rx/bitn" type="array" db_ref_id="1">
+  <obj_property name="ElementShortName">u_rx/bitn[2:0]</obj_property>
+  <obj_property name="ObjectShortName">u_rx/bitn[2:0]</obj_property>
+  <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/dut/u_rx/shift" type="array" db_ref_id="1">
+  <obj_property name="ElementShortName">u_rx/shift[7:0]</obj_property>
+  <obj_property name="ObjectShortName">u_rx/shift[7:0]</obj_property>
+  <obj_property name="Radix">HEXRADIX</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/rx_data" type="array" db_ref_id="1">
+  <obj_property name="ElementShortName">rx_data[7:0]</obj_property>
+  <obj_property name="ObjectShortName">rx_data[7:0]</obj_property>
+  <obj_property name="Radix">HEXRADIX</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/rx_valid" type="logic" db_ref_id="1">
+  <obj_property name="ElementShortName">rx_valid</obj_property>
+  <obj_property name="ObjectShortName">rx_valid</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/rx_frame_err" type="logic" db_ref_id="1">
+  <obj_property name="ElementShortName">rx_frame_err</obj_property>
+  <obj_property name="ObjectShortName">rx_frame_err</obj_property>
+ </wvobject>
+ <wvobject fp_name="/tb_uart/test" type="array" db_ref_id="1">
+  <obj_property name="ElementShortName">test[31:0]</obj_property>
+  <obj_property name="ObjectShortName">test[31:0]</obj_property>
+  <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+ </wvobject>
+</wave_config>
